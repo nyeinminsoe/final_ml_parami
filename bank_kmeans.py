@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 import joblib
 
 # personal info
-logo = "parami.jpg"
+logo = "parami.png"
 st.sidebar.image(logo, use_container_width=True)
 st.sidebar.markdown("""
 Introduction to Machine Learning\n
