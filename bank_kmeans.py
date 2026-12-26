@@ -83,7 +83,7 @@ cluster_df = df_clustered[df_clustered['cluster'] == selected_cluster]
 
 
 plot_cols = [c for c in df.columns if c != 'cluster']
-_, x_col, _, y_col, _ = st.columns([1.5, 2, 1.5, 2, 1.5])
+_, x_col, _, y_col, _ = st.columns(5)
 x_axis = x_col.selectbox("Select X-axis", plot_cols, index=0)
 y_axis = y_col.selectbox("Select Y-axis", plot_cols, index=4)
 
