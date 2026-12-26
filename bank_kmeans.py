@@ -42,8 +42,7 @@ st.markdown("Detailed breakdown of clusters resulted from the model.")
 
 
 # Select Cluster
-st.sidebar.header("Filter")
-selected_cluster = st.sidebar.selectbox("Select a Cluster to Inspect", sorted(df_clustered['cluster'].unique()))
+selected_cluster = st.selectbox("Select a Cluster to Inspect", sorted(df_clustered['cluster'].unique()))
 
 
 # cluster info
